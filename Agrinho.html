@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte - Futuro Sustentável</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.4rem;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 30px;
+    background:#4CAF50;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#2e7d32;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    color:#2e7d32;
+    font-size:2.2rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+.sobre{
+    background:#e8f5e9;
+    text-align:center;
+}
+
+.sobre p{
+    max-width:900px;
+    margin:auto;
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.numeros{
+    background:#2e7d32;
+    color:white;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    text-align:center;
+    gap:20px;
+}
+
+.stat h2{
+    font-size:3rem;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>🌱 Agro Forte</h1>
+        <p>Construindo um Futuro Sustentável para o Campo e para o Mundo</p>
+        <a href="#sobre" class="btn">Saiba Mais</a>
+    </div>
+</header>
+
+<section id="sobre" class="sobre">
+    <h2 class="section-title">Quem Somos</h2>
+    <p>
+        O Agro Forte acredita que o crescimento do agronegócio deve caminhar lado a lado
+        com a preservação ambiental. Investimos em tecnologia, inovação e práticas
+        sustentáveis para produzir mais, utilizando menos recursos naturais e protegendo
+        as futuras gerações.
+    </p>
+</section>
+
+<section>
+    <h2 class="section-title">Nossos Pilares</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🌿 Sustentabilidade</h3>
+            <p>Produção responsável com foco na conservação do solo, da água e da biodiversidade.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚜 Tecnologia</h3>
+            <p>Uso de agricultura de precisão para aumentar a eficiência e reduzir desperdícios.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌎 Meio Ambiente</h3>
+            <p>Compromisso com a redução de impactos ambientais e recuperação de áreas verdes.</p>
+        </div>
+
+        <div class="card">
+            <h3>🤝 Comunidade</h3>
+            <p>Valorização das pessoas e fortalecimento das comunidades rurais.</p>
+        </div>
+    </div>
+</section>
+
+<section class="numeros">
+    <h2 class="section-title" style="color:white;">Impacto Positivo</h2>
+
+    <div class="stats">
+        <div class="stat">
+            <h2>95%</h2>
+            <p>Eficiência Hídrica</p>
+        </div>
+
+        <div class="stat">
+            <h2>80%</h2>
+            <p>Redução de Desperdícios</p>
+        </div>
+
+        <div class="stat">
+            <h2>100+</h2>
+            <p>Produtores Parceiros</p>
+        </div>
+
+        <div class="stat">
+            <h2>50 mil</h2>
+            <p>Árvores Preservadas</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Nossa Visão</h2>
+
+    <div class="card">
+        <p style="font-size:1.1rem; line-height:1.8;">
+            Ser referência em produção agrícola sustentável, promovendo inovação,
+            produtividade e respeito ao meio ambiente. Acreditamos que o futuro do agro
+            é forte quando é sustentável.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Agro Forte - Futuro Sustentável | Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
